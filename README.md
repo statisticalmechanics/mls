@@ -114,6 +114,8 @@ mls/
 
 [An Introduction to Transformers](https://arxiv.org/abs/2304.10557) by Richard E. Turner
 
+[Understanding Transformers and Attention Mechanisms: An Introduction for Applied Mathematicians](https://arxiv.org/abs/2604.00965) by Michel Fabrice Serret
+
 [Tutorial: Deriving the Standard Variational Autoencoder (VAE) Loss Function](https://arxiv.org/abs/1907.08956) by Stephen Odaibo
 
 [Neural Network playground](https://playground.tensorflow.org/)
