@@ -74,7 +74,7 @@ mls/
 
 [Understanding Machine Learning: From Theory to Algorithms](https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/) (pdf) by Shai Shalev-Shwartz and Shai Ben-David (2014)
 
-[Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/) (online) by Michael Nielsen (2015)
+[Neural Networks and Deep Learning](https://nielsensdeeplearningbook.org/) (online) by Michael Nielsen (2015)
 
 [Deep Learning](https://www.deeplearningbook.org/) (online) by Ian Goodfellow,Yoshua Bengio and Aaron Courville (2016)
 
@@ -134,6 +134,8 @@ mls/
 
 [Machine Learning For Physicists lecture series](https://machine-learning-for-physicists.org/) by Florian Marquardt
 
+[Mathematics of Machine Learning](https://ocw.mit.edu/courses/18-657-mathematics-of-machine-learning-fall-2015/pages/lecture-notes/) by Prof. Philippe Rigollet at MIT
+
 ## Links to datasets
 
 [ODAC25](https://huggingface.co/facebook/ODAC25) The Open Direct Air Capture 2025 
@@ -143,3 +145,7 @@ mls/
 [Computational-ADME](https://github.com/molecularinformatics/Computational-ADME) Absorption, distribution, metabolism and excretion (ADME)
 
 [Tox21](https://tripod.nih.gov/tox21/challenge/) Toxicology in the 21st Century dataset
+
+[The Gold Chemist](https://thegoldchemist.com/) 838 chemicals. All legal to make and sell. All above gold.
+
+[LIPID MAPS](https://lipidmaps.org/)
