@@ -80,6 +80,8 @@ mls/
 
 [A high-bias, low-variance introduction to Machine Learning for physicists](https://www.sciencedirect.com/science/article/pii/S0370157319300766) (review paper) by Mehta et al. (2019)
 
+[Deep Learning for Coders with Fastai and PyTorch](https://course.fast.ai/Resources/book.html) (online) by Jeremy Howard and Sylvain Gugger (2020) 
+
 [Deep Learning for Molecules and Materials](https://dmol.pub/) (online) by Andrew D. White and others (2021)
 
 [Machine Learning - A First Course for Engineers and Scientists](https://smlbook.org/) (online pdf) by Andreas Lindholm, Niklas Wahlström, Fredrik Lindsten, and Thomas B. Schön (2022)
@@ -123,6 +125,8 @@ mls/
 [e-means for clustering](https://e-means.github.io/) by Swann Bessa
 
 [A visual explanation for regularization of linear models](https://explained.ai/regularization/) by Terence Parr
+
+[Interactive Tutorials on AI: Flow Matching, Diffusion, and Speculative Decoding](https://www.fast.ai/posts/2026-11-30-tutorials/) by fast.ai
 
 ## Links to other interesting courses
 
