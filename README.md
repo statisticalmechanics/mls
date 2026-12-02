@@ -128,6 +128,10 @@ mls/
 
 [Interactive Tutorials on AI: Flow Matching, Diffusion, and Speculative Decoding](https://www.fast.ai/posts/2026-11-30-tutorials/) by fast.ai
 
+[Generative Modeling by Estimating Gradients of the Data Distribution](https://yang-song.net/blog/2021/score/) by Yang Song
+
+[What are Diffusion Models?](https://lilianweng.github.io/posts/2021-07-11-diffusion-models/) by Lilian Weng
+
 ## Links to other interesting courses
 
 [Machine Learning in Chemistry](https://xuhuihuang.github.io/mlchem/) by Prof. Xuhui Huang at UW Madison
@@ -143,6 +147,8 @@ mls/
 ## Links to datasets
 
 [ODAC25](https://huggingface.co/facebook/ODAC25) The Open Direct Air Capture 2025 
+
+[OMol25](https://huggingface.co/facebook/OMol25) The Open Molecules Dataset 2025
 
 [Nemotron-RL-litmus-bench-v0.2](https://huggingface.co/datasets/nvidia/Nemotron-RL-litmus-bench-v0.2) Nvidia 50000 chemical reasoning questions dataset 
 
