@@ -132,6 +132,10 @@ mls/
 
 [What are Diffusion Models?](https://lilianweng.github.io/posts/2021-07-11-diffusion-models/) by Lilian Weng
 
+[Attention? Attention!](https://lilianweng.github.io/posts/2018-06-24-attention/)
+
+[Flow-based Deep Generative Models](https://lilianweng.github.io/posts/2018-10-13-flow-models/)
+
 ## Links to other interesting courses
 
 [Machine Learning in Chemistry](https://xuhuihuang.github.io/mlchem/) by Prof. Xuhui Huang at UW Madison
