@@ -136,6 +136,10 @@ mls/
 
 [Flow-based Deep Generative Models](https://lilianweng.github.io/posts/2018-10-13-flow-models/)
 
+[A tutorial on how to learn to transform noise to anything](https://love4all.ai/blog/a-tutorial-on-how-to-learn-to-transform-noise-to-anything/) by Nando de Freitas
+
+[Diffusion and flow matching tutorial](https://love4all.ai/blog/diffusion-and-flow-matching-tutorial/)
+
 ## Links to other interesting courses
 
 [Machine Learning in Chemistry](https://xuhuihuang.github.io/mlchem/) by Prof. Xuhui Huang at UW Madison
