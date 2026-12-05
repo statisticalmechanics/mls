@@ -110,6 +110,8 @@ mls/
 
 ## Links to tutorials (papers, online essays, interactive demos)
 
+[MLU-EXPLAIN](https://mlu-explain.github.io/) by Machine Learning University (MLU) 
+
 [A guide to convolution arithmetic for deep learning](https://arxiv.org/abs/1603.07285) by Vincent Dumoulin and Francesco Visin
 
 [An overview of gradient descent optimization algorithms](https://arxiv.org/abs/1609.04747) by Sebastian Ruder
@@ -139,6 +141,12 @@ mls/
 [A tutorial on how to learn to transform noise to anything](https://love4all.ai/blog/a-tutorial-on-how-to-learn-to-transform-noise-to-anything/) by Nando de Freitas
 
 [Diffusion and flow matching tutorial](https://love4all.ai/blog/diffusion-and-flow-matching-tutorial/)
+
+[Understanding Diffusion Models: A Unified Perspective](https://calvinyluo.com/2022/08/26/diffusion-tutorial.html) by Calvin Luo
+
+[Diffusion Models (explained for Scientists)](https://bravoabad.substack.com/p/diffusion-models-explained-for-scientists) by Jorge Bravo Abad
+
+[What a machine-learning force field really is](https://bravoabad.substack.com/p/what-a-machine-learning-force-field) 
 
 ## Links to other interesting courses
 
