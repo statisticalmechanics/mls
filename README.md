@@ -150,6 +150,12 @@ mls/
 
 [What a machine-learning force field really is](https://bravoabad.substack.com/p/what-a-machine-learning-force-field) 
 
+[Deep linear networks are a surprisingly useful toy model of weight-space dynamics](https://learningmechanics.pub/deep-linear-nets/) by Learning Mechanics
+
+[How LLMs Actually Work](https://www.0xkato.xyz/how-llms-actually-work/) by 0xkato
+
+[Complete Implementation Suite](https://github.com/pageman/sutskever-30-implementations) by Ilya Sutskever 
+
 ## Links to other interesting courses
 
 [Machine Learning in Chemistry](https://xuhuihuang.github.io/mlchem/) by Prof. Xuhui Huang at UW Madison
@@ -177,3 +183,5 @@ mls/
 [The Gold Chemist](https://thegoldchemist.com/) 838 chemicals. All legal to make and sell. All above gold.
 
 [LIPID MAPS](https://lipidmaps.org/)
+
+[PubChemQC](https://zenodo.org/records/23749554) CSV tables of a quantum chemical dataset of 11,398,933 neutral, closed-shell molecules from PubChem
