@@ -154,8 +154,6 @@ mls/
 
 [How LLMs Actually Work](https://www.0xkato.xyz/how-llms-actually-work/) by 0xkato
 
-[Complete Implementation Suite](https://github.com/pageman/sutskever-30-implementations) by Ilya Sutskever 
-
 ## Links to other interesting courses
 
 [Machine Learning in Chemistry](https://xuhuihuang.github.io/mlchem/) by Prof. Xuhui Huang at UW Madison
@@ -185,3 +183,15 @@ mls/
 [LIPID MAPS](https://lipidmaps.org/)
 
 [PubChemQC](https://zenodo.org/records/23749554) CSV tables of a quantum chemical dataset of 11,398,933 neutral, closed-shell molecules from PubChem
+
+## Code Samples
+
+[Complete Implementation Suite](https://github.com/pageman/sutskever-30-implementations) by Ilya Sutskever 
+
+[Machine Learning Notebooks, 3rd edition](https://github.com/ageron/handson-ml3) by Aurélien Geron
+
+[Python Machine Learning (3rd Ed.)](https://github.com/rasbt/python-machine-learning-book-3rd-edition) by Sebastian Raschka
+
+[Deep Learning with Python](https://github.com/fchollet/deep-learning-with-python-notebooks) by Francois Chollet
+
+[Understanding Deep Learning](https://github.com/udlbook/udlbook/tree/main/Notebooks) by Simon Prince
