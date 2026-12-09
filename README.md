@@ -112,6 +112,8 @@ mls/
 
 [MLU-EXPLAIN](https://mlu-explain.github.io/) by Machine Learning University (MLU) 
 
+[Stanford CS 229](https://stanford.edu/~shervine/teaching/cs-229/) by Afshine Amidi
+
 [A guide to convolution arithmetic for deep learning](https://arxiv.org/abs/1603.07285) by Vincent Dumoulin and Francesco Visin
 
 [An overview of gradient descent optimization algorithms](https://arxiv.org/abs/1609.04747) by Sebastian Ruder
@@ -165,6 +167,8 @@ mls/
 [Machine Learning For Physicists lecture series](https://machine-learning-for-physicists.org/) by Florian Marquardt
 
 [Mathematics of Machine Learning](https://ocw.mit.edu/courses/18-657-mathematics-of-machine-learning-fall-2015/pages/lecture-notes/) by Prof. Philippe Rigollet at MIT
+
+[Introduction to Deep Learning](https://deeplearning.cs.cmu.edu/) by Carnegie Mellon University
 
 ## Links to datasets
 
