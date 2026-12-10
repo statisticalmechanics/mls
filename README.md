@@ -86,9 +86,15 @@ mls/
 
 [Machine Learning - A First Course for Engineers and Scientists](https://smlbook.org/) (online pdf) by Andreas Lindholm, Niklas Wahlström, Fredrik Lindsten, and Thomas B. Schön (2022)
 
+[The Science of Deep Learning](https://www.thescienceofdeeplearning.org/) (partially online) by Iddo Drori (2022)
+
+[Introduction to Machine Learning](https://www.wolfram.com/language/introduction-machine-learning/) (online) by Etienne Bernard (2022)
+
 [Introduction to Machine Learning](https://princeton-introml.github.io/) (pdf lecture notes) by Princeton professors
 
 [Understanding Deep Learning](https://udlbook.github.io/udlbook/) (online) by Simon J. D. Prince (2023)
+
+[Probabilistic Machine Learning](https://probml.github.io/pml-book/) (pdf) by Kevin Murphy (2023)
 
 [Dive into Deep Learning](https://d2l.ai/) (online) by Amazon engineers (2023)
 
