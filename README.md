@@ -164,6 +164,18 @@ mls/
 
 [How LLMs Actually Work](https://www.0xkato.xyz/how-llms-actually-work/) by 0xkato
 
+[Vector Database by Hand](https://www.byhand.ai/p/14-can-you-calculate-a-vector-database) by Prof. Tom Yeh
+
+[Build a neural network](https://pro.byhand.ai/workflow/build-mlp) by ByHand
+
+[Train LeNet-5 to Read Handwriting](https://pro.byhand.ai/workflow/train-lenet)
+
+[Look Inside AlexNet](https://pro.byhand.ai/workflow/alexnet)
+
+[Generate Text](https://pro.byhand.ai/workflow/generate)
+
+[Translate with the Original Transformer](https://pro.byhand.ai/workflow/translate)
+
 ## Links to other interesting courses
 
 [Machine Learning in Chemistry](https://xuhuihuang.github.io/mlchem/) by Prof. Xuhui Huang at UW Madison
