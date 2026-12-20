@@ -176,6 +176,10 @@ mls/
 
 [Translate with the Original Transformer](https://pro.byhand.ai/workflow/translate)
 
+[Diffusion and flow matching tutorial](https://love4all.ai/blog/diffusion-and-flow-matching-tutorial/) by love4all.ai
+
+[A tutorial on how to learn to transform noise to anything](https://love4all.ai/blog/a-tutorial-on-how-to-learn-to-transform-noise-to-anything/)
+
 ## Links to other interesting courses
 
 [Machine Learning in Chemistry](https://xuhuihuang.github.io/mlchem/) by Prof. Xuhui Huang at UW Madison
@@ -190,7 +194,11 @@ mls/
 
 [Introduction to Deep Learning](https://deeplearning.cs.cmu.edu/) by Carnegie Mellon University
 
+[Introduction to Flow Matching and Diffusion Models 2026](https://diffusion.csail.mit.edu/2026/) by MIT
+
 ## Links to datasets
+
+[Google Dataset Search](https://datasetsearch.research.google.com/)
 
 [ODAC25](https://huggingface.co/facebook/ODAC25) The Open Direct Air Capture 2025 
 
@@ -208,6 +216,8 @@ mls/
 
 [PubChemQC](https://zenodo.org/records/23749554) CSV tables of a quantum chemical dataset of 11,398,933 neutral, closed-shell molecules from PubChem
 
+[IUPAC Digitized pKa Dataset](https://github.com/IUPAC/Dissociation-Constants) 24,211 pKa entries of 10,626 unique molecules 
+
 ## Code Samples
 
 [Complete Implementation Suite](https://github.com/pageman/sutskever-30-implementations) by Ilya Sutskever 
@@ -219,3 +229,4 @@ mls/
 [Deep Learning with Python](https://github.com/fchollet/deep-learning-with-python-notebooks) by Francois Chollet
 
 [Understanding Deep Learning](https://github.com/udlbook/udlbook/tree/main/Notebooks) by Simon Prince
+
