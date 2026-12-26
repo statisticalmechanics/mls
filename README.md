@@ -78,6 +78,8 @@ mls/
 
 [Deep Learning](https://www.deeplearningbook.org/) (online) by Ian Goodfellow,Yoshua Bengio and Aaron Courville (2016)
 
+[Foundations of Machine Learning](https://cs.nyu.edu/~mohri/mlbook/) (pdf) by Mehryar Mohri, Afshin Rostamizadeh, and Ameet Talwalkar (2018)
+
 [A high-bias, low-variance introduction to Machine Learning for physicists](https://www.sciencedirect.com/science/article/pii/S0370157319300766) (review paper) by Mehta et al. (2019)
 
 [Deep Learning for Coders with Fastai and PyTorch](https://course.fast.ai/Resources/book.html) (online) by Jeremy Howard and Sylvain Gugger (2020) 
