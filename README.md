@@ -102,6 +102,8 @@ mls/
 
 [The Little Book of Deep Learning](https://fleuret.org/francois/lbdl.html) (pdf) by François Fleuret (2023)
 
+[Data Science and Machine Learning: Mathematical and Statistical Methods](https://people.smp.uq.edu.au/DirkKroese/DSML/) (pdf) by Dirk P. Kroese et al. (2024)(2026)
+
 [Introduction to Machine Learning](https://www.cis.jhu.edu/~younes/machine_learning.pdf) (pdf) by Laurent Younes (2025)
 
 [Deep Learning with Python, 3rd Edition](https://deeplearningwithpython.io/) (online) by François Chollet and Matthew Watson (2025)
