@@ -200,6 +200,8 @@ mls/
 
 [Introduction to Flow Matching and Diffusion Models 2026](https://diffusion.csail.mit.edu/2026/) by MIT
 
+[Neural Networks for Data Science](https://www.sscardapane.it/teaching/nnds-2026/) by Simone Scardapane at La Sapienza, Rome
+
 ## Links to datasets
 
 [Google Dataset Search](https://datasetsearch.research.google.com/)
